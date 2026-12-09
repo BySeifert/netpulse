@@ -3,28 +3,14 @@
   <h1>NetPulse</h1>
   <p>Windows-Desktop-App für WLAN-Analyse, Live-Speedtests, Spektrum-Scans und Router-Optimierung.</p>
 
-  <p>
-    <a href="https://github.com/BySeifert/netpulse/releases/latest">
-      <img src="https://img.shields.io/github/v/release/BySeifert/netpulse?style=flat-square&color=38bdf8&label=Release" alt="Latest Release" />
-    </a>
-    <a href="https://github.com/BySeifert/netpulse/releases">
-      <img src="https://img.shields.io/github/downloads/BySeifert/netpulse/total?style=flat-square&color=10b981&label=Downloads" alt="Downloads" />
-    </a>
-    <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0284c7?style=flat-square" alt="Windows 10 / 11 x64" />
-    <a href="LICENSE">
-      <img src="https://img.shields.io/badge/License-MIT-64748b?style=flat-square" alt="MIT License" />
-    </a>
-  </p>
+[![Latest Release](https://img.shields.io/github/v/release/BySeifert/netpulse?style=flat-square&color=38bdf8&label=Release)](https://github.com/BySeifert/netpulse/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/BySeifert/netpulse/total?style=flat-square&color=10b981&label=Downloads&cacheSeconds=300)](https://github.com/BySeifert/netpulse/releases)
+![Windows 10 / 11 x64](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0284c7?style=flat-square)
+[![MIT License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](LICENSE)
 
-  <p>
-    <a href="https://github.com/BySeifert/netpulse/releases/latest/download/NetPulse-Setup.exe">
-      <img src="https://img.shields.io/badge/Download-Windows%20Installer%20(.exe)-0284c7?style=for-the-badge" alt="Download Windows Installer" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/BySeifert/netpulse/releases/latest/download/NetPulse-Portable.exe">
-      <img src="https://img.shields.io/badge/Download-Portable%20(.exe)-1e293b?style=for-the-badge" alt="Download Portable" />
-    </a>
-  </p>
+[![Download Windows Installer](https://img.shields.io/badge/Download-Windows%20Installer%20(.exe)-0284c7?style=for-the-badge)](https://github.com/BySeifert/netpulse/releases/latest/download/NetPulse-Setup.exe)
+[![Download Portable](https://img.shields.io/badge/Download-Portable%20(.exe)-1e293b?style=for-the-badge)](https://github.com/BySeifert/netpulse/releases/latest/download/NetPulse-Portable.exe)
+
 </div>
 
 ---
