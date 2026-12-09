@@ -1,0 +1,11 @@
+node_modules/
+client/node_modules/
+client/dist/
+dist-app/
+release/
+data/
+.cache/
+*.log
+*.tsbuildinfo
+AGENTS.md
+CODEBASE.md

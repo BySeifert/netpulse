@@ -1,0 +1,110 @@
+{
+  "name": "netpulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NetPulse — Native Windows Desktop Wi-Fi Audit, Spectrum & Speed Telemetry Suite",
+  "author": "BySeifert",
+  "license": "MIT",
+  "homepage": "https://github.com/BySeifert/netpulse#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BySeifert/netpulse.git"
+  },
+  "main": "dist-app/electron/main.js",
+  "scripts": {
+    "generate:icons": "node scripts/generate-icons.mjs",
+    "build:client": "npm --prefix client run build",
+    "build:app": "tsc -p tsconfig.app.json",
+    "build": "npm run generate:icons && npm run build:client && npm run build:app",
+    "typecheck": "tsc -p tsconfig.app.json --noEmit && npm --prefix client run typecheck",
+    "start:server": "node dist-app/server/src/index.js",
+    "start:desktop": "electron .",
+    "package:win": "npm run build && electron-builder --win --publish never",
+    "release:win": "npm run build && electron-builder --win --publish always"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.2",
+    "@fastify/static": "^8.1.1",
+    "electron-updater": "^6.8.11",
+    "fastify": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "electron": "^35.1.5",
+    "electron-builder": "^26.0.12",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  },
+  "build": {
+    "appId": "com.netpulse.wifi.desktop",
+    "productName": "NetPulse",
+    "copyright": "Copyright © 2026 NetPulse",
+    "electronDist": "node_modules/electron/dist",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist-app/**/*",
+      "client/dist/**/*",
+      "build/icon.png",
+      "build/icon.ico",
+      "build/tray.png",
+      "package.json",
+      "!**/*.db",
+      "!**/*.db-wal",
+      "!**/*.db-shm",
+      "!**/*.sqlite",
+      "!data/**/*",
+      "!release/**/*"
+    ],
+    "asar": true,
+    "asarUnpack": [
+      "build/**/*"
+    ],
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "BySeifert",
+        "repo": "netpulse",
+        "releaseType": "release"
+      }
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "dir",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "NetPulse",
+      "uninstallDisplayName": "NetPulse",
+      "artifactName": "NetPulse-Setup.exe"
+    },
+    "portable": {
+      "artifactName": "NetPulse-Portable.exe"
+    }
+  }
+}
