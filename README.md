@@ -29,7 +29,7 @@ Alle Releases und Changelogs findest du unter [Releases](https://github.com/BySe
 
 ---
 
-<img width="1393" height="962" alt="image" src="https://github.com/user-attachments/assets/2740a4e4-76ee-4fc0-a779-74e15a25727c" />
+<img width="1391" height="965" alt="image" src="https://github.com/user-attachments/assets/0cd9c0f1-c960-4ba4-b3ec-1adf4945bd99" />
 
 ## Funktionsumfang
 
