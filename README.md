@@ -29,6 +29,8 @@ Alle Releases und Changelogs findest du unter [Releases](https://github.com/BySe
 
 ---
 
+<img width="1391" height="963" alt="Demo" src="https://github.com/user-attachments/assets/960c9d36-a577-487a-bbb6-cf61cd172254" />
+
 ## Funktionsumfang
 
 - **Normal- & Profi-Modus (`Ctrl+M`):**
